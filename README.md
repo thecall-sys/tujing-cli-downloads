@@ -6,7 +6,16 @@
 
 选择权限，复制指令发给助手，然后在图境网页登录并确认。安装和查看模型不扣积分。授权后提交生成会直接扣积分，上传指定原图会占用空间。
 
-## 下载 1.6.1
+## 下载 1.7.0
+
+- [Windows x64 对话安装包](https://raw.githubusercontent.com/thecall-sys/tujing-cli-downloads/main/tujing-cli-1.7.0-agent-win-x64.zip)
+- [SHA-256 校验文件](https://raw.githubusercontent.com/thecall-sys/tujing-cli-downloads/main/tujing-cli-1.7.0-agent-win-x64.zip.sha256)
+
+本版支持一次规划 2 至 20 份成品，可混合图片和视频。生成前可列出明细和总预算，列清单不扣积分。确认生成后按子单扣费，超时请查原批次，不要重复提交。
+
+例如，先说“帮我规划三张海报，预算一共 21 积分，先列清单”。核对模型、规格和总价后再明确要求生成。示例金额以实际报价为准。
+
+## 上一版本 1.6.1
 
 - [Windows x64 对话安装包](https://raw.githubusercontent.com/thecall-sys/tujing-cli-downloads/main/tujing-cli-1.6.1-agent-win-x64.zip)
 - [SHA-256 校验文件](https://raw.githubusercontent.com/thecall-sys/tujing-cli-downloads/main/tujing-cli-1.6.1-agent-win-x64.zip.sha256)
